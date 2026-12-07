@@ -1,0 +1,16 @@
+{
+  "client_id": "https://shawntotaram.github.io/pie-oauth-metadata/client.json",
+  "client_name": "PIE Publishing Controller",
+  "application_type": "native",
+  "redirect_uris": [
+    "http://localhost:15678/rest/oauth2-credential/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
